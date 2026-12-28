@@ -40,7 +40,7 @@ assert.match(changes,/2026-05-11/);
 assert.match(changes,/2026-11-30/);
 assert.match(changes,/15\+0 rapid/);
 assert.match(changes,/In development · December 2026/);
-assert.match(changes,/github\.com\/MAVIS-creator\/Chess-game\/pull\/17/);
+assert.match(changes,/github\.com\/Klyvex-Studios\/Chess-game\/pull\/17/);
 assert.equal((changes.match(/class="cedar-release-entry"/g)||[]).length,9);
 assert.match(await readFile('dist/roadmap.html','utf8'),/not released features/);
 

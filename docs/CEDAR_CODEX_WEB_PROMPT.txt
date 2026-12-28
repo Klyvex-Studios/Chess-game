@@ -1,8 +1,8 @@
 You are Codex Web continuing an EXISTING Cedar Chess pull request. This is an implementation assignment, not a research-only answer.
 
-REPOSITORY: MAVIS-creator/Chess-game
+REPOSITORY: Klyvex-Studios/Chess-game
 BASE BRANCH: feature/cedar-coach-classroom
-EXISTING DRAFT PR: https://github.com/MAVIS-creator/Chess-game/pull/17
+EXISTING DRAFT PR: https://github.com/Klyvex-Studios/Chess-game/pull/17
 SUPABASE PROJECT (existing, do NOT recreate): krhayreuszwjdvwwwbmf
 
 Your first action must be to read these complete documents from this branch:

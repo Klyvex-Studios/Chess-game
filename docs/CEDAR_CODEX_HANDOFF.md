@@ -5,8 +5,8 @@
 
 ## 1. Exact repository, branch, owners and product boundary
 
-- Repository: **MAVIS-creator/Chess-game** — https://github.com/MAVIS-creator/Chess-game
-- Existing draft PR: **#17** — https://github.com/MAVIS-creator/Chess-game/pull/17
+- Repository: **Klyvex-Studios/Chess-game** — https://github.com/Klyvex-Studios/Chess-game
+- Existing draft PR: **#17** — https://github.com/Klyvex-Studios/Chess-game/pull/17
 - Existing branch: **feature/cedar-coach-classroom**. Start from this branch or a task branch based on it. Do not start from main, create a replacement application, close PR #17, or open an unrelated competing PR.
 - Framework: Vite + TypeScript + Three.js + chess.js frontend, Vercel server functions, Supabase Auth/Postgres, Stockfish 19 on existing GCP Cloud Run with browser WASM fallback.
 - **Main product:** Cedar Chess Play remains a free, complete standard chess game. **Coach Arena:** optional training mode, not a rebrand of the entire site.

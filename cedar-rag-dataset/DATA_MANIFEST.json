@@ -5,7 +5,7 @@
   "gcp_project": "joint-inspection-510310",
   "gcp_source_vm": "cedar-library-index (us-central1-a)",
   "google_drive_folder": "Cedar-Chess-RAG-Dataset",
-  "github_repository": "https://github.com/MAVIS-creator/Chess-game",
+  "github_repository": "https://github.com/Klyvex-Studios/Chess-game",
   "total_files": 101,
   "total_bytes": 6126280911,
   "total_gib": 5.7055,

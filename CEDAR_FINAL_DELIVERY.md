@@ -10,7 +10,7 @@ Production release remains gated on ownership, database backup and migration, si
 
 ## Phase 8 checkpoint
 
-Phase 8 continues the implementation in [draft PR 17](https://github.com/MAVIS-creator/Chess-game/pull/17) on `feature/cedar-coach-classroom`. The verified starting HEAD was `b5bdd0b44bafb3cba2a2a2b8299904305ee2e9e7`. The previous CI checkpoint was run `46330568053`. The prior implementation report remains the record of that checkpoint. This file was added because the named final delivery file was absent at the starting HEAD.
+Phase 8 continues the implementation in [draft PR 17](https://github.com/Klyvex-Studios/Chess-game/pull/17) on `feature/cedar-coach-classroom`. The verified starting HEAD was `b5bdd0b44bafb3cba2a2a2b8299904305ee2e9e7`. The previous CI checkpoint was run `46330568053`. The prior implementation report remains the record of that checkpoint. This file was added because the named final delivery file was absent at the starting HEAD.
 
 **Release status is gated.** The serverless limit is repaired. Vercel reported a successful branch preview. The preview passed 23 authenticated HTTP smoke checks. Hosted migration, verified owner access, provider and payment tests remain release gates. Commercial checkout and public Advanced and Master activation remain disabled.
 
