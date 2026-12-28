@@ -6,8 +6,8 @@ This directory contains the complete documentation, schemas, manifests, SHA-256 
 
 To avoid GitHub's 100 MiB / 2 GiB file-size limits and avoid routing multi-gigabyte transfers through personal internet connections, the complete `5.71 GiB` (`6,126,280,911` bytes, `101` files) dataset was transferred **cloud-to-cloud** from GCP (`joint-inspection-510310` / `cedar-library-index` in `us-central1-a`) to Google Drive:
 
-- **Google Drive Folder:** `Cedar-Chess-RAG-Dataset` (`akintunde.dolapo1@gmail.com`)
-- **GitHub Repository (Docs, Manifests, Seed & Runtime Code):** [`MAVIS-creator/Chess-game`](https://github.com/MAVIS-creator/Chess-game) (`cedar-rag-dataset/`)
+- **Google Drive Folder:** `Cedar-Chess-RAG-Dataset` (access managed by authorized dataset maintainers)
+- **GitHub Repository (Docs, Manifests, Seed & Runtime Code):** [`Klyvex-Studios/Chess-game`](https://github.com/Klyvex-Studios/Chess-game) (`cedar-rag-dataset/`)
 
 Alternatively, you can rebuild the exact same SQLite index from official Lichess sources using `runtime/fetch_sources.py` and `runtime/build_index.py` (see Setup below).
 

@@ -2,7 +2,7 @@
 
 **Release decision: NO-GO for paid activation, merge or production deployment.**
 The implementation is delivered on `feature/cedar-coach-classroom`, existing draft
-[PR17](https://github.com/MAVIS-creator/Chess-game/pull/17). Starting commit:
+[PR17](https://github.com/Klyvex-Studios/Chess-game/pull/17). Starting commit:
 `11020c422ec39e55d08f33f9ab665d8c08101ba1`. Final delivery SHA is recorded in the
 PR delivery summary. No hosted database migration, production deployment,
 new cloud resource, model-weight download or paid inference was performed.
@@ -27,7 +27,7 @@ Official Google Cloud SDK591.0.0 was already installed under
 adding that existing SDK to PATH, `bash scripts/cedar-gcp-preflight.sh` succeeded.
 No duplicate CLI install or browser-account assumption was used.
 
-- CLI principal: `akintunde.dolapo1@gmail.com`.
+- CLI principal: verified historical operator (personal email redacted during studio handover).
 - Verified project: `joint-inspection-510310`, number `567370443508`.
 - Existing `chatgpt-stockfish`, `us-central1`, revision `chatgpt-stockfish-00009-njl`.
 - URL: `https://chatgpt-stockfish-7d5y5wcyta-uc.a.run.app`; documented numeric URL

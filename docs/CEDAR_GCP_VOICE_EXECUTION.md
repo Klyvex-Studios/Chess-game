@@ -4,7 +4,7 @@
 
 ## 0. Identify the correct systems before creating anything
 
-- GitHub repository: **MAVIS-creator/Chess-game**
+- GitHub repository: **Klyvex-Studios/Chess-game**
 - Branch to work from: **feature/cedar-coach-classroom**, existing **draft PR #17**.
 - Existing chess server is the public HTTP endpoint **https://chatgpt-stockfish-567370443508.us-central1.run.app** in **us-central1**. Its numeric Google Cloud project number in the URL is **567370443508**, NOT a verified PROJECT_ID string. Do NOT infer an arbitrary project ID from this number.
 - Existing Vercel API route **api/engine.js** already forwards Stockfish 19 evaluation requests to that server when configured, using CHESS_MCP_URL and MCP_AUTH_TOKEN. A browser Stockfish 19 WASM fallback also exists. Reuse them; no new expensive Stockfish GPU deployment.

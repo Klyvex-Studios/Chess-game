@@ -236,7 +236,7 @@ const enhanceLanding = () => {
       : `<div class="landing-section-header"><span class="eyebrow">♛ Contact Cedar Chess</span><button type="button" data-detail-close aria-label="Close contact section">×</button></div>
          <h2>Questions, ideas, or a bug to report?</h2>
          <p>Use the project's GitHub issue tracker to contact the development team, suggest features, or report a problem. Please do not post passwords, private account details, or API keys.</p>
-         <a class="landing-section-cta" href="https://github.com/MAVIS-creator/Chess-game/issues/new" target="_blank" rel="noopener noreferrer">Open contact and feedback</a>`;
+         <a class="landing-section-cta" href="https://github.com/Klyvex-Studios/Chess-game/issues/new" target="_blank" rel="noopener noreferrer">Open contact and feedback</a>`;
 
     detail.hidden = false;
     for (const button of nav.querySelectorAll<HTMLButtonElement>("button")) {
